@@ -1,0 +1,382 @@
+[
+  {
+    "query_id": "cf5cd917-d7f2-458d-9814-df973c3a8c32",
+    "doc_id": "2406.18046v2",
+    "section_id": 9,
+    "gold_section_snippet": "# V. WHAT CAN WE SAY ABOUT THE TIME-DEPENDENT AB-EFFECT, AFTER ALL ? \n\nThrough the analyses in the previous two sections, we have confirmed that the AB-phase shift can generally be expressed as space-time line-integrals in either of the two equivalent forms as follows,\n\n$$\n\\phi_{A B}=-e \\oint_{C_{1}-C_{2}} A_{\\mu} d x^{\\mu}=-e\\left\\{\\int_{C_{1}} A_{\\mu} d x^{\\mu}-\\int_{C_{2}} A_{\\mu} d x^{\\mu}\\rig",
+    "query": "What happens to the AB-phase shift when considering rapidly oscillating sinusoidal magnetic flux?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "For rapidly oscillating sinusoidal magnetic flux, the AB-phase shift becomes \\(\\phi_{A B}=e \\Phi_{0} \\frac{\\sin \\Omega t_{f}}{\\Omega t_{f}}\\)."
+  },
+  {
+    "query_id": "dd1772ea-0e31-4981-b7f0-93e544a8cd89",
+    "doc_id": "2410.17011v3",
+    "section_id": 9,
+    "gold_section_snippet": "# 6 Conclusion \n\nThis paper uses proprietary data from BizReach, an online job scouting platform in Japan, spanning from 2014 to 2024, to estimate the matching function for high-skill employed workers in a private on-the-job search platform. The results are compared to a public off-the-job search platform, specifically targeting unemployed workers seeking full-time jobs. Findings suggest that matc",
+    "query": "What is the difference in matching efficiency between private and public job search platforms?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "The study found that matching efficiency on a private job search platform for high-skill workers is more volatile but generally higher than on a public platform. This suggests an increasing reliance on private platforms for high-skill job searches."
+  },
+  {
+    "query_id": "29de4093-a8ca-48d3-b877-2a4a98800f90",
+    "doc_id": "2410.17011v3",
+    "section_id": 4,
+    "gold_section_snippet": "# 2.2 Trend comparison \n\nFigure 2 provides a comparative analysis of labor market dynamics between the Hello Work public employment platform (left panel) and a private scouting platform (right panel) from 2014 to 2024. For confidentiality reasons, the y-axis levels for the platform panels have been masked and are therefore not directly comparable with Hello Work panels.\n\nIn the Hello Work panel, t",
+    "query": "What is the difference between worker-side and vacancy-side matching probabilities on Japanese job platforms?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "There is a disparity between worker-side and vacancy-side matching probabilities on the private platform compared to Hello Work, despite user growth and job postings."
+  },
+  {
+    "query_id": "e5e01958-6011-4690-a7c2-6ca516c51973",
+    "doc_id": "2406.18046v2",
+    "section_id": 3,
+    "gold_section_snippet": "# III. QUANTUM MECHANICS OF THE TIME-DEPENDENT AB-PHASE SHIFT \n\nThe basic lagrangian describing the motion of the electron under the influence of the external electromagnetic potential is given by\n\n$$\nL=\\frac{1}{2} m \\dot{\\boldsymbol{x}}^{2}+e\\left[A^{0}(\\boldsymbol{x}, t)-\\dot{\\boldsymbol{x}} \\cdot \\boldsymbol{A}(\\boldsymbol{x}, t)\\right]\n$$\n\nwhere $A^{\\mu}(\\boldsymbol{x}, t)=\\left(A^{0}(\\boldsym",
+    "query": "Why is Stokes' theorem important in analyzing time-dependent vector potentials?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "Stokes' theorem helps analyze how vector fields behave over surfaces, but its application to time-dependent vector potentials requires careful consideration due to interdependencies between spatial coordinates and time on space-time curves."
+  },
+  {
+    "query_id": "70fd72f5-f7e0-4a76-b1b4-5f71e3554cb6",
+    "doc_id": "2410.17011v3",
+    "section_id": 4,
+    "gold_section_snippet": "# 2.2 Trend comparison \n\nFigure 2 provides a comparative analysis of labor market dynamics between the Hello Work public employment platform (left panel) and a private scouting platform (right panel) from 2014 to 2024. For confidentiality reasons, the y-axis levels for the platform panels have been masked and are therefore not directly comparable with Hello Work panels.\n\nIn the Hello Work panel, t",
+    "query": "What factors might contribute to declining job-worker finding rates in Japanese employment markets?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "Declining job-worker finding rates may be attributed to inefficiencies or competition from more engaging private scouting platforms."
+  },
+  {
+    "query_id": "8a69949b-a9b1-4b8a-87a1-7dd9ffb310d7",
+    "doc_id": "2406.18046v2",
+    "section_id": 12,
+    "gold_section_snippet": "# Appendix A: On the path-independence of the gauge function $\\Lambda(x)$ defined by Eq.(28). \n\nConsider two space-time paths $C_{1}$ and $C_{2}$, both of which start from a fixed space-time point $x_{0}^{\\mu}$ and end at the point $x^{\\mu}$. The gauge functions $\\Lambda\\left(x ; C_{1}\\right)$ and $\\Lambda\\left(x ; C_{2}\\right)$ are respectively defined by the following line integrals :\n\n$$\n\\begin",
+    "query": "Why is path independence important in quantum mechanics?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "Path independence ensures that physical observables like phase shifts are consistent regardless of the specific trajectory taken by particles. This concept is crucial for maintaining coherence and predictability in quantum systems."
+  },
+  {
+    "query_id": "ecaded59-318f-40e2-94f8-4d4f3525e83c",
+    "doc_id": "2406.18046v2",
+    "section_id": 9,
+    "gold_section_snippet": "# V. WHAT CAN WE SAY ABOUT THE TIME-DEPENDENT AB-EFFECT, AFTER ALL ? \n\nThrough the analyses in the previous two sections, we have confirmed that the AB-phase shift can generally be expressed as space-time line-integrals in either of the two equivalent forms as follows,\n\n$$\n\\phi_{A B}=-e \\oint_{C_{1}-C_{2}} A_{\\mu} d x^{\\mu}=-e\\left\\{\\int_{C_{1}} A_{\\mu} d x^{\\mu}-\\int_{C_{2}} A_{\\mu} d x^{\\mu}\\rig",
+    "query": "Is there an effect on angular velocity due to an induced electric field in a time-varying magnetic flux case?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "Yes, in a time-varying magnetic flux case, the angular velocity of charged particles changes due to forces from induced electric fields."
+  },
+  {
+    "query_id": "77d639f4-ce89-406a-b2a9-331b9c4fe29c",
+    "doc_id": "2412.12783v2",
+    "section_id": 6,
+    "gold_section_snippet": "## B. Stochastic magnetic tunnel junctions\n\nOur goal is to demonstrate how noise-based learning can be implemented in networks comprised of stochastic magnetic tunnel junctions. SMTJs are magnetoresistive elements, where the thermal fluctuation of the magnetization leads to random fluctuations of the resistance $[16,31]$. The origin of the resistance fluctuations is the fluctuation of a ferromagne",
+    "query": "Can superparamagnetism result in two-level switching with nanosecond dwell times?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "Yes."
+  },
+  {
+    "query_id": "635aa250-e430-4689-acee-6efc096b2b16",
+    "doc_id": "2406.18046v2",
+    "section_id": 4,
+    "gold_section_snippet": "# IV. ON THE TREATMENT BASED ON THE 4-DIMENSIONAL STOKES THEOREM \n\nThe 4-dimensional Stokes theorem was already written down in (3). However, to understand more precise meaning of this important theorem, it is better to express it in more accurate form as follows :\n\n$$\n\\oint_{C_{1}-C_{2}} A_{\\mu}(x) d x^{\\mu}=\\frac{1}{2} \\iint_{S\\left(C_{1}-C_{2}\\right)} F_{\\mu \\nu}(x) d x^{\\mu} \\wedge d x^{\\nu}\n$",
+    "query": "Does the surface integral in the Stokes theorem involve a field-strength tensor?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "Yes."
+  },
+  {
+    "query_id": "d1b6cdeb-0752-47d1-b1ed-bf6de55b5a23",
+    "doc_id": "2406.18046v2",
+    "section_id": 6,
+    "gold_section_snippet": "# B. Magnetic field contribution \n\nNext, let us evaluate the magnetic field contribution to the surface integral. Using the relations\n\n$$\nF_{y z}=F_{z x}=0, \\quad F_{x y}=\\left\\{\\begin{aligned}\n-B(t) & (0 \\leq \\rho<R) \\\\\n0 & (\\rho>R)\n\\end{aligned}\\right.\n$$\n\nwe have\n\n$$\n\\begin{aligned}\n\\frac{1}{2} F_{\\mu \\nu} d x^{\\mu} \\wedge d x^{\\nu} \\left\\lvert\\,{ }_{m a g n e t i c}\\right. & =F_{x y} d x \\wedg",
+    "query": "Does the expression for magnetic field contribution involve integration over both $\\rho$ and $\\phi$?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "Yes."
+  },
+  {
+    "query_id": "aa2f1128-db21-4c84-ad33-51ad3eabb7d0",
+    "doc_id": "2410.17011v3",
+    "section_id": 7,
+    "gold_section_snippet": "# 5 Results\n### 5.1 Matching efficiency and elasticity in the platform\n\nFigure 3 presents a comparison of matching efficiency and matching elasticity between the Hello Work public employment platform (left panel) and a private scouting platform (right panel) from 2014 to 2024. In the Hello Work platform, as depicted in panel (a), matching efficiency remains relatively stable around the baseline (n",
+    "query": "How does elasticity with respect to vacancies change for employment platforms from 2014 to 2024?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "For both platforms, elasticity with respect to vacancies increases significantly. By 2022 for Hello Work and reaching similar levels by 2024 for the private platform."
+  },
+  {
+    "query_id": "7ce53dae-1362-44cf-bd46-123a2254a3f8",
+    "doc_id": "2410.17011v3",
+    "section_id": 0,
+    "gold_section_snippet": "#### Abstract\n\nI use proprietary data from the online job scouting platform BizReach in Japan, spanning from 2014 to 2024, to estimate the matching function for high-skill employed workers on a private on-the-job search platform, employing a novel nonparametric approach developed by Lange and Papageorgiou (2020). This analysis is compared to the public off-the-job search platform, Hello Work. The ",
+    "query": "How do nonparametric methods contribute to understanding job matching functions?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "Nonparametric methods allow researchers to estimate relationships without assuming a specific functional form for data distribution. This flexibility helps capture complex patterns and variations within data sets like those from job search platforms, providing more accurate insights into how well these systems perform under different conditions."
+  },
+  {
+    "query_id": "681cef62-6860-436f-871e-d426c2e0c4c5",
+    "doc_id": "2411.07751v2",
+    "section_id": 6,
+    "gold_section_snippet": "## D. Summary\n\nAlthough previous AVSE methods have achieved remarkable success, they often encounter challenges such as visual input quality dependency, narrow focus on facial features, and limited use of environmental signals. To address these problems, we propose a novel VC-S\u00b2 E method which is built on the selective SSM architecture.\n\nSpecifically, it incorporates visual environmental informati",
+    "query": "Why is it important to incorporate environmental signals into AVSE systems?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "Incorporating environmental signals helps improve the system's ability to distinguish between background noise and target speech, leading to better performance in diverse acoustic scenarios."
+  },
+  {
+    "query_id": "d2c706e6-bcb0-434f-b408-236aef7aea27",
+    "doc_id": "2412.12783v2",
+    "section_id": 1,
+    "gold_section_snippet": "#### Abstract\n\nBrain-inspired learning in physical hardware has enormous potential to learn fast at minimal energy expenditure. One of the characteristics of biological learning systems is their ability to learn in the presence of various noise sources. Inspired by this observation, we introduce a novel noisebased learning approach for physical systems implementing multi-layer neural networks. Sim",
+    "query": "What is a novel approach to implementing neural networks in physical systems?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "A novel approach involves using noise-based learning methods for physical systems that implement multi-layer neural networks. This method leverages the inherent noise in physical devices to achieve effective learning, similar to biological systems."
+  },
+  {
+    "query_id": "4c912997-92fe-4ff9-8f92-5dbfda2df234",
+    "doc_id": "2405.07102v3",
+    "section_id": 25,
+    "gold_section_snippet": "# 8 Discussion \n\nIn this work, we systematically study the problem with a pair of nested instrumental variables. We show that the switcher average treatment effect, or SWATE, can be non-parametrically identified under a novel nested IV assumption and develop an efficient-influence-function-based estimator for it. We also develop a projection-based test and a non-parametric test that formally asses",
+    "query": "What is the switcher average treatment effect (SWATE)?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "The switcher average treatment effect, or SWATE, can be non-parametrically identified under a novel nested IV assumption."
+  },
+  {
+    "query_id": "b58d6c17-2ad6-4d0d-83f4-cc89dfc17122",
+    "doc_id": "2410.17011v3",
+    "section_id": 2,
+    "gold_section_snippet": "# 1.1 Related literature \n\nThis paper contributes to three key areas of research: nonparametric matching functions, on-thejob search, and online job search platforms operated by private firms.\n\nFirst, it adds to the empirical literature on the estimation of the matching function, a foundational component in macroeconomic models. Using a novel nonparametric approach developed by Lange and Papageorg",
+    "query": "What trends are observed in the elasticity of online job search platforms in Japan from 2014 to 2024?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "There is an increasing trend towards greater elasticity as these platforms adapt to changing labor market dynamics and user needs."
+  },
+  {
+    "query_id": "82a48996-a518-41aa-a240-00f1e189aebc",
+    "doc_id": "2410.17011v3",
+    "section_id": 4,
+    "gold_section_snippet": "# 2.2 Trend comparison \n\nFigure 2 provides a comparative analysis of labor market dynamics between the Hello Work public employment platform (left panel) and a private scouting platform (right panel) from 2014 to 2024. For confidentiality reasons, the y-axis levels for the platform panels have been masked and are therefore not directly comparable with Hello Work panels.\n\nIn the Hello Work panel, t",
+    "query": "What is the trend in labor market tightness (V/U) for Hello Work from 2014 to 2024?",
+    "type": "extractive",
+    "source": "text-image",
+    "ground_truth_answer": "The labor market tightness (V/U) for Hello Work remains below one and shows slight fluctuations over time."
+  },
+  {
+    "query_id": "0b167c9b-a10f-4ccc-a42c-fe313bf235b6",
+    "doc_id": "2412.12783v2",
+    "section_id": 2,
+    "gold_section_snippet": "## I. INTRODUCTION\n\nRealizing learning in hardware by harnessing the physical properties of neuromorphic devices is currently a very active field of research owing to the potential to realize much more energy-efficient and conceptually new routes towards intelligent machinery, which can adapt to its environment at minimal energy expenditure $[1,2]$.\n\nIn recent years, various unconventional learnin",
+    "query": "What are the benefits of using noise in neuromorphic hardware for learning?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "Utilizing noise in neuromorphic hardware can lead to more energy-efficient and adaptive intelligent systems. Noise is inherent in physical devices, especially at small scales, and embracing it as a principle for learning can enhance the robustness and scalability of these systems."
+  },
+  {
+    "query_id": "ff23db78-4589-46ea-838b-20e079810194",
+    "doc_id": "2406.18046v2",
+    "section_id": 3,
+    "gold_section_snippet": "# III. QUANTUM MECHANICS OF THE TIME-DEPENDENT AB-PHASE SHIFT \n\nThe basic lagrangian describing the motion of the electron under the influence of the external electromagnetic potential is given by\n\n$$\nL=\\frac{1}{2} m \\dot{\\boldsymbol{x}}^{2}+e\\left[A^{0}(\\boldsymbol{x}, t)-\\dot{\\boldsymbol{x}} \\cdot \\boldsymbol{A}(\\boldsymbol{x}, t)\\right]\n$$\n\nwhere $A^{\\mu}(\\boldsymbol{x}, t)=\\left(A^{0}(\\boldsym",
+    "query": "How do gauge transformations affect the Schr\u00f6dinger equation for an electron?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "Gauge transformations can simplify the Schr\u00f6dinger equation by eliminating vector potentials, resulting in a free Schr\u00f6dinger equation for a transformed wave function. This allows for analysis of phase changes without altering physical predictions."
+  },
+  {
+    "query_id": "23123f42-2aaa-4964-95ce-b32f771957bd",
+    "doc_id": "2411.07751v2",
+    "section_id": 13,
+    "gold_section_snippet": "## V. CONCLUSION AND FUTURE WORK\n\nIn this paper, we introduce a novel SAV-SE task that addresses speech enhancement by leveraging visual information from noisy environments. In contrast to existing works that rely on visual lip or face motions, our work is the first to enhance speech using rich contextual information from synchronized video as an auxiliary cue. Specifically, our proposed VC-S ${ }",
+    "query": "How does the SAV-SE method improve speech enhancement in noisy environments?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "The SAV-SE method enhances speech by using visual information from synchronized video as an auxiliary cue, rather than relying solely on lip or face motions. It integrates Conformer and Mamba modules to effectively distinguish and mitigate environmental noise, resulting in superior performance compared to other methods."
+  },
+  {
+    "query_id": "208003ab-5b90-4e05-9d5e-ff457f954de0",
+    "doc_id": "2411.07751v2",
+    "section_id": 11,
+    "gold_section_snippet": "## C. Ablation Study\n\n1) Model Input and Architecture: In Table II, we ablate the model inputs and architectures using the MUSIC noise dataset. When removing the scenario-aware audio embedding $\\mathbf{E}_{a}$ from our proposed VC-S ${ }^{2} \\mathrm{E}$ model, the PESQ and STOI values were reduced by 0.21 and $0.86 \\%$. Moreover, without the video prior $\\mathbf{E}_{v}$, PESQ and STOI further degr",
+    "query": "How does removing scenario-aware audio embedding affect model performance in terms of noise reduction?",
+    "type": "abstractive",
+    "source": "text-table-image",
+    "ground_truth_answer": "Removing scenario-aware audio embedding from models leads to decreased PESQ and STOI values, indicating reduced effectiveness in noise reduction. This suggests that these embeddings play a crucial role in enhancing model capability to focus on relevant contextual elements for better noise suppression."
+  },
+  {
+    "query_id": "5dccd210-faae-48b0-8052-b959455ccaf1",
+    "doc_id": "2412.12783v2",
+    "section_id": 1,
+    "gold_section_snippet": "#### Abstract\n\nBrain-inspired learning in physical hardware has enormous potential to learn fast at minimal energy expenditure. One of the characteristics of biological learning systems is their ability to learn in the presence of various noise sources. Inspired by this observation, we introduce a novel noisebased learning approach for physical systems implementing multi-layer neural networks. Sim",
+    "query": "How does the performance of noise-based local learning compare with traditional algorithms like backpropagation?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "The performance of noise-based local learning approaches that of conventional backpropagation algorithms, which are effective but energy-costly. This suggests that embracing device-inherent noise can lead to efficient and less energy-intensive alternatives."
+  },
+  {
+    "query_id": "3d35579f-8ce6-48dc-b0c3-5aec506f73e1",
+    "doc_id": "2412.12783v2",
+    "section_id": 10,
+    "gold_section_snippet": "## Approximated sMTJ noise\n\nA single sMTJ can be considered as a Bernoulli random variable with dwell times distributed according to a Poisson distribution. For this approximation we assume that when noise is needed, the dwell time will already have passed. Thus we draw from a symmetric Bernoulli distribution, scaling the result by a factor $\\alpha$. If multi-level noise is desired, $h$ samples ar",
+    "query": "Are the dwell times of an sMTJ distributed according to a Poisson distribution?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "Yes."
+  },
+  {
+    "query_id": "45798190-9b79-490b-a009-27f6cd82f871",
+    "doc_id": "2405.07102v3",
+    "section_id": 15,
+    "gold_section_snippet": "### 4.1 Wald-type estimator\n\nWhen the IV assignment is randomized between and within each stratum $(G=a$ or $b)$, as in a randomized clinical trial, a classical Wald estimator for ACOATE is $\\widehat{\\psi}_{\\mathrm{ACO}}^{\\mathrm{Wald}}=\\frac{\\widehat{\\delta}_{a}}{\\widehat{\\eta}_{a}}$, where\n\n$$\n\\begin{aligned}\n& \\widehat{\\delta}_{a}=\\frac{1}{\\sum_{i} \\mathbb{1}\\left\\{Z_{i}=1_{a}\\right\\}} \\sum_{Z_",
+    "query": "Is there a Wald-type estimator formulated for SWATE?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "Yes."
+  },
+  {
+    "query_id": "bf8db03a-f1fd-492c-895a-d66eebd76f60",
+    "doc_id": "2412.12783v2",
+    "section_id": 7,
+    "gold_section_snippet": "# C. Learning with sMTJ noise\n## Analog learning\n\nSince the main advantages of noise-based learning with sMTJs are realised in fully analog circuitry, we provide a minimal ANP-perceptron circuit design illustrated in Figure 1. Voltages function as inputs while resistances function as weights. Noise is injected into the node as a volatile voltage source, due to the fluctuating resistance of the sMT",
+    "query": "What is the role of noise in analog neural networks using magnetic tunnel junctions?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "Noise in analog neural networks using superparamagnetic magnetic tunnel junctions (sMTJs) helps enhance training performance by providing random perturbations. This allows for finer adjustments and increased fluctuation rates, improving learning dynamics."
+  },
+  {
+    "query_id": "1e96b357-ecc6-4550-982f-b0ffc1cc0ebc",
+    "doc_id": "2406.18046v2",
+    "section_id": 9,
+    "gold_section_snippet": "# V. WHAT CAN WE SAY ABOUT THE TIME-DEPENDENT AB-EFFECT, AFTER ALL ? \n\nThrough the analyses in the previous two sections, we have confirmed that the AB-phase shift can generally be expressed as space-time line-integrals in either of the two equivalent forms as follows,\n\n$$\n\\phi_{A B}=-e \\oint_{C_{1}-C_{2}} A_{\\mu} d x^{\\mu}=-e\\left\\{\\int_{C_{1}} A_{\\mu} d x^{\\mu}-\\int_{C_{2}} A_{\\mu} d x^{\\mu}\\rig",
+    "query": "What is the expression for the AB-phase shift in a time-dependent magnetic flux scenario?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "The AB-phase shift in a time-dependent magnetic flux scenario is expressed as \\(\\phi_{A B}=e \\frac{\\bar{\\Phi}\\left(t_{f}\\right)}{t_{f}}\\)."
+  },
+  {
+    "query_id": "0c43236e-0db7-4e72-958d-dabff779e2aa",
+    "doc_id": "2412.12783v2",
+    "section_id": 1,
+    "gold_section_snippet": "#### Abstract\n\nBrain-inspired learning in physical hardware has enormous potential to learn fast at minimal energy expenditure. One of the characteristics of biological learning systems is their ability to learn in the presence of various noise sources. Inspired by this observation, we introduce a novel noisebased learning approach for physical systems implementing multi-layer neural networks. Sim",
+    "query": "Why is embracing device-inherent noise beneficial for physical system implementations?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "Embracing device-inherent noise allows for more energy-efficient and faster-learning processes by utilizing the natural characteristics of physical devices instead of trying to eliminate or reduce these noises, leading towards more practical applications in brain-inspired computing."
+  },
+  {
+    "query_id": "55dd77ba-c154-43db-a50d-c10e12d8c1a7",
+    "doc_id": "2405.07102v3",
+    "section_id": 1,
+    "gold_section_snippet": "# 1 Introduction\n### 1.1 Instrumental variable (IV); complier average treatment effect; generalizability\n\nScientific inquiries often involve investigating cause-and-effect relationships. Randomization is a powerful tool for drawing valid causal inference. Randomized controlled trials (RCTs) are widely regarded as the gold standard for establishing causality. However, drawing a valid causal conclus",
+    "query": "What is the complier average treatment effect (CATE) and its limitations?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "The complier average treatment effect (CATE) measures the causal effect within a latent subgroup that complies with their assigned treatment level. However, it cannot be generalized to the entire population without additional assumptions, limiting its broader applicability."
+  },
+  {
+    "query_id": "40a42e52-66b4-496c-8c7f-23f4869a5561",
+    "doc_id": "2412.12783v2",
+    "section_id": 2,
+    "gold_section_snippet": "## I. INTRODUCTION\n\nRealizing learning in hardware by harnessing the physical properties of neuromorphic devices is currently a very active field of research owing to the potential to realize much more energy-efficient and conceptually new routes towards intelligent machinery, which can adapt to its environment at minimal energy expenditure $[1,2]$.\n\nIn recent years, various unconventional learnin",
+    "query": "What challenges exist when implementing contrastive learning methods like equilibrium propagation in hardware?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "Implementing contrastive methods such as equilibrium propagation is challenging due to sensitivity to device variability. These methods often require exact device twins or precise control over system states, which can be difficult with inherent device variability."
+  },
+  {
+    "query_id": "34929556-df3f-4868-83fb-992d6da93202",
+    "doc_id": "2410.17011v3",
+    "section_id": 4,
+    "gold_section_snippet": "# 2.2 Trend comparison \n\nFigure 2 provides a comparative analysis of labor market dynamics between the Hello Work public employment platform (left panel) and a private scouting platform (right panel) from 2014 to 2024. For confidentiality reasons, the y-axis levels for the platform panels have been masked and are therefore not directly comparable with Hello Work panels.\n\nIn the Hello Work panel, t",
+    "query": "What trend is observed in the number of users on the private platform from 2014 to 2024?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "The number of users on the private platform shows a significant increase from 2014 to 2024."
+  },
+  {
+    "query_id": "8cbcf105-ae16-4e26-8864-1a3ba135b1ee",
+    "doc_id": "2412.12783v2",
+    "section_id": 2,
+    "gold_section_snippet": "## I. INTRODUCTION\n\nRealizing learning in hardware by harnessing the physical properties of neuromorphic devices is currently a very active field of research owing to the potential to realize much more energy-efficient and conceptually new routes towards intelligent machinery, which can adapt to its environment at minimal energy expenditure $[1,2]$.\n\nIn recent years, various unconventional learnin",
+    "query": "How does the decorrelated activity-based node perturbation (DANP) algorithm improve learning in stochastic networks?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "The DANP algorithm improves learning by directly injecting physical noise into individual nodes, bypassing the need for measuring system states without perturbations. It requires only two forward passes under different noise conditions and does not rely on accessing or correlating noise fluctuations, making it practical for implementation."
+  },
+  {
+    "query_id": "b44c9470-0f99-4108-b3b9-0fbb28f21b03",
+    "doc_id": "2411.07751v2",
+    "section_id": 5,
+    "gold_section_snippet": "## C. State Space Models\n\nState space models (SSMs) have emerged as a powerful alternative to Transformer-based architectures for modeling long-range contextual dependencies in sequential data. Unlike Transformers, which rely heavily on self-attention mechanisms to capture interactions between distant tokens, SSMs provide a more efficient framework for processing sequences by leveraging dynamic st",
+    "query": "Is Mamba considered a potential next-generation backbone for ASR and SE tasks in the speech domain?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "Yes."
+  },
+  {
+    "query_id": "8ff2b83e-4263-45e5-9303-d18c5f290798",
+    "doc_id": "2406.18046v2",
+    "section_id": 0,
+    "gold_section_snippet": "#### Abstract\n\nThe time-dependent Aharonov-Bohm (AB) effect considers the situation in which the magnetic flux inside the solenoid changes time-dependently. Different from the standard AB-effect, the problem is unexpectedly subtle and not easy to solve without any doubt, which is the reason why it is still in a state of unsettlement even theoretically. The difficulty originates from the fact that ",
+    "query": "What is the time-dependent Aharonov-Bohm effect?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "The time-dependent Aharonov-Bohm effect involves a scenario where the magnetic flux inside a solenoid changes over time. This variation introduces complexities in theoretical analysis, as it requires considering line-integrals of the vector potential in four-dimensional space, leading to ongoing debates about its implications."
+  },
+  {
+    "query_id": "3c8717a1-901f-4ed4-896a-7874eadbed4d",
+    "doc_id": "2411.07751v2",
+    "section_id": 13,
+    "gold_section_snippet": "## V. CONCLUSION AND FUTURE WORK\n\nIn this paper, we introduce a novel SAV-SE task that addresses speech enhancement by leveraging visual information from noisy environments. In contrast to existing works that rely on visual lip or face motions, our work is the first to enhance speech using rich contextual information from synchronized video as an auxiliary cue. Specifically, our proposed VC-S ${ }",
+    "query": "What challenges does SAV-SE face with real-world applications, and how might these be addressed?",
+    "type": "abstractive",
+    "source": "text",
+    "ground_truth_answer": "In real-world scenarios, challenges such as incomplete or occluded data can affect performance. To address this, future work will focus on developing strategies that ensure reliable operation even when key modalities like visual scenes or lip regions are partially missing or degraded."
+  },
+  {
+    "query_id": "f0dee76b-2ae9-4d3d-8095-05817693ead7",
+    "doc_id": "2410.17011v3",
+    "section_id": 2,
+    "gold_section_snippet": "# 1.1 Related literature \n\nThis paper contributes to three key areas of research: nonparametric matching functions, on-thejob search, and online job search platforms operated by private firms.\n\nFirst, it adds to the empirical literature on the estimation of the matching function, a foundational component in macroeconomic models. Using a novel nonparametric approach developed by Lange and Papageorg",
+    "query": "What impact did Japan's Work Style Reform Laws have on on-the-job searches?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "The laws increased on-the-job searches by promoting flexible career paths without stigma."
+  },
+  {
+    "query_id": "cf8f504d-b6d6-456b-a7b4-78a3db8a1b73",
+    "doc_id": "2412.12783v2",
+    "section_id": 5,
+    "gold_section_snippet": "# Input decorrelation \n\nFor single-layer networks, we can show that ANP is robust, highly performant, and trains extremely well. However, although ANP is more aligned with the true gradient, still performance lags significantly behind that of gradient descent in multi-layer networks. It was shown in Ref. [20] that this performance gap can be overcome by ensuring that the inputs to each network lay",
+    "query": "What does DANP stand for?",
+    "type": "extractive",
+    "source": "text",
+    "ground_truth_answer": "DANP stands for Decorrelated Activity-based Node Perturbation."
+  },
+  {
+    "query_id": "680ad66b-015f-4df6-889c-b0b36b07cc47",
+    "doc_id": "2410.17011v3",
+    "section_id": 4,
+    "gold_section_snippet": "# 2.2 Trend comparison \n\nFigure 2 provides a comparative analysis of labor market dynamics between the Hello Work public employment platform (left panel) and a private scouting platform (right panel) from 2014 to 2024. For confidentiality reasons, the y-axis levels for the platform panels have been masked and are therefore not directly comparable with Hello Work panels.\n\nIn the Hello Work panel, t",
+    "query": "Did hiring counts decline or increase on the private platform since its user engagement rise in 2018?",
+    "type": "extractive",
+    "source": "text-image",
+    "ground_truth_answer": "Hiring counts have gradually increased since user engagement rose in 2018."
+  },
+  {
+    "query_id": "edbd8865-8977-48ac-99ef-6035a471a400",
+    "doc_id": "2411.07751v2",
+    "section_id": 6,
+    "gold_section_snippet": "## D. Summary\n\nAlthough previous AVSE methods have achieved remarkable success, they often encounter challenges such as visual input quality dependency, narrow focus on facial features, and limited use of environmental signals. To address these problems, we propose a novel VC-S\u00b2 E method which is built on the selective SSM architecture.\n\nSpecifically, it incorporates visual environmental informati",
+    "query": "What role do visual cues play in scene-aware audio-visual speech enhancement?",
+    "type": "abstractive",
+    "source": "text-image",
+    "ground_truth_answer": "Visual cues provide contextual information about the environment, which can be used to enhance the clarity and intelligibility of speech by informing the system about background noise conditions."
+  }
+]

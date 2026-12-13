@@ -1,0 +1,29 @@
+[
+  {
+    "pipeline": "1. Dense-Only (BGE-small)",
+    "num_queries": 38,
+    "ChunkHit@5": 0.9737,
+    "MRR@5": 0.8408,
+    "NDCG@5": 0.8738,
+    "p50_latency_ms": 16.9,
+    "p95_latency_ms": 39.2
+  },
+  {
+    "pipeline": "2. Hybrid (Dense + BM25 RRF)",
+    "num_queries": 38,
+    "ChunkHit@5": 0.9474,
+    "MRR@5": 0.8482,
+    "NDCG@5": 0.8728,
+    "p50_latency_ms": 24.8,
+    "p95_latency_ms": 29.9
+  },
+  {
+    "pipeline": "3. Hybrid + ONNX Reranker",
+    "num_queries": 38,
+    "ChunkHit@5": 0.9474,
+    "MRR@5": 0.8553,
+    "NDCG@5": 0.8788,
+    "p50_latency_ms": 1212.3,
+    "p95_latency_ms": 1580.2
+  }
+]

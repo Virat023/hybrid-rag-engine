@@ -1,0 +1,52 @@
+﻿import json
+from pathlib import Path
+import httpx
+
+RAW_DIR = Path("data/raw")
+EVAL_PATH = Path("data/eval_dataset.json")
+BASE_URL = "https://huggingface.co/datasets/vectara/open_ragbench/resolve/main/pdf/arxiv"
+
+
+def main(num_papers: int = 5) -> None:
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    with httpx.Client(timeout=30.0, follow_redirects=True) as client:
+        print("Fetching benchmark metadata...")
+        pdf_urls = client.get(f"{BASE_URL}/pdf_urls.json").json()
+        queries = client.get(f"{BASE_URL}/queries.json").json()
+        qrels = client.get(f"{BASE_URL}/qrels.json").json()
+        answers = client.get(f"{BASE_URL}/answers.json").json()
+
+        target_docs = list({rel["doc_id"] for rel in qrels.values()})[:num_papers]
+
+        downloaded = set()
+        for doc_id in target_docs:
+            url = pdf_urls.get(doc_id)
+            if not url:
+                continue
+            pdf_path = RAW_DIR / f"{doc_id}.pdf"
+            print(f"Downloading {doc_id}.pdf ...")
+            resp = client.get(url)
+            if resp.status_code == 200 and resp.content.startswith(b"%PDF"):
+                pdf_path.write_bytes(resp.content)
+                downloaded.add(doc_id)
+
+        eval_samples = []
+        for q_id, rel in qrels.items():
+            if rel["doc_id"] in downloaded and q_id in queries and q_id in answers:
+                eval_samples.append(
+                    {
+                        "query_id": q_id,
+                        "doc_id": rel["doc_id"],
+                        "query": queries[q_id]["query"],
+                        "type": queries[q_id].get("type", "unknown"),
+                        "source": queries[q_id].get("source", "text"),
+                        "ground_truth_answer": answers[q_id],
+                    }
+                )
+
+        EVAL_PATH.write_text(json.dumps(eval_samples, indent=2), encoding="utf-8")
+        print(f"\nDone! Saved {len(downloaded)} PDFs to {RAW_DIR} and {len(eval_samples)} QA pairs to {EVAL_PATH}.")
+
+
+if __name__ == "__main__":
+    main()
